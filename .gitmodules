@@ -4,3 +4,9 @@
 [submodule "01-ai-programming-python"]
 	path = 01-ai-programming-python
 	url = git@github.com:flaviofrancisco/01-ai-programming-python.git
+[submodule "02-generative-ai-fundamentals"]
+	path = 02-generative-ai-fundamentals
+	url = git@github.com:flaviofrancisco/02-generative-ai-fundamentals.git
+[submodule "03-generative-ai-fundamentals"]
+	path = 03-generative-ai-fundamentals
+	url = git@github.com:flaviofrancisco/03-generative-ai-fundamentals.git
